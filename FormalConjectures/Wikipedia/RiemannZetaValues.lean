@@ -49,44 +49,48 @@ theorem irrational_five : ∃ x, Irrational x ∧ riemannZeta 5 = x := by
 /--
 $\zeta(7)$ is irrational.
 
-Proved by OpenAI in December 2026 [OAI26z], with a Lean proof
+OpenAI claims a proof (December 2026 preprint, not yet refereed) [OAI26z],
+with a Lean proof
 `OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_seven`
 in openai/math (commit 0a7d702).
 -/
-@[category research solved, AMS 11 33]
+@[category research open, AMS 11 33]
 theorem irrational_seven : ∃ x, Irrational x ∧ riemannZeta 7 = x := by
   sorry
 
 /--
 $\zeta(9)$ is irrational.
 
-Proved by OpenAI in December 2026 [OAI26z], with a Lean proof
+OpenAI claims a proof (December 2026 preprint, not yet refereed) [OAI26z],
+with a Lean proof
 `OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_nine`
 in openai/math (commit 0a7d702).
 -/
-@[category research solved, AMS 11 33]
+@[category research open, AMS 11 33]
 theorem irrational_nine : ∃ x, Irrational x ∧ riemannZeta 9 = x := by
   sorry
 
 /--
 $\zeta(11)$ is irrational.
 
-Proved by OpenAI in December 2026 [OAI26z], with a Lean proof
+OpenAI claims a proof (December 2026 preprint, not yet refereed) [OAI26z],
+with a Lean proof
 `OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_eleven`
 in openai/math (commit 0a7d702).
 -/
-@[category research solved, AMS 11 33]
+@[category research open, AMS 11 33]
 theorem irrational_eleven : ∃ x, Irrational x ∧ riemannZeta 11 = x := by
   sorry
 
 /--
 $\zeta(2n + 1)$ is irrational for any $n\in\mathbb{N}^{+}$.
 
-Proved by OpenAI in December 2026 [OAI26z], with a Lean proof
+OpenAI claims a proof (December 2026 preprint, not yet refereed) [OAI26z],
+with a Lean proof
 `OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_odd`
 in openai/math (commit 0a7d702).
 -/
-@[category research solved, AMS 11 33]
+@[category research open, AMS 11 33]
 theorem irrational_odd (n : ℕ) (hn : 0 < n) :
     ∃ x, Irrational x ∧ riemannZeta (2 * n + 1) = x := by
   sorry
@@ -127,11 +131,12 @@ Apéry's irrationality theorem [Ap79]).
 
 *Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Ap%C3%A9ry%27s_constant)
 
-Proved by OpenAI in December 2026 [OAI26z], with a Lean proof
+OpenAI claims a proof (December 2026 preprint, not yet refereed) [OAI26z],
+with a Lean proof
 `OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.transcendental_three`
 in openai/math (commit 0a7d702).
 -/
-@[category research solved, AMS 11 33]
+@[category research open, AMS 11 33]
 theorem transcendental_three : Transcendental ℚ (riemannZeta 3) := by
   sorry
 

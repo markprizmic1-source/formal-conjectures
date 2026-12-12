@@ -41,11 +41,12 @@ namespace Irrational
 
 /-- Are $e$ and $\pi$ algebraically independent?
 
-Proved by OpenAI in December 2026 [OAI26s], with a Lean proof
+OpenAI claims a proof (December 2026 preprint, not yet refereed) [OAI26s],
+with a Lean proof
 `OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_pi`
 in openai/math (commit 0a7d702).
 -/
-@[category research solved, question, AMS 33]
+@[category research open, question, AMS 33]
 theorem algebraicIndependent_e_pi :
     AlgebraicIndependent ℚ ![e, π] := by
   sorry
@@ -53,12 +54,13 @@ theorem algebraicIndependent_e_pi :
 /--
 Is $e + \pi$ irrational?
 
-Follows from OpenAI's December 2026 Lean theorem [OAI26s]
+This would follow from OpenAI's December 2026 Lean theorem [OAI26s] (preprint, not yet
+refereed)
 `OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_add_pi_e_mul_pi`.
-A Lean proof of this exact statement is at
+A Lean derivation of this exact statement from that theorem is at
 https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/UnconditionalS1.lean.
 -/
-@[category research solved, question, AMS 33]
+@[category research open, question, AMS 33]
 theorem irrational_e_plus_pi :
     Irrational (e + π) := by
   sorry
@@ -66,12 +68,13 @@ theorem irrational_e_plus_pi :
 /--
 Is $e \pi$ irrational?
 
-Follows from OpenAI's December 2026 Lean theorem [OAI26s]
+This would follow from OpenAI's December 2026 Lean theorem [OAI26s] (preprint, not yet
+refereed)
 `OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_add_pi_e_mul_pi`.
-A Lean proof of this exact statement is at
+A Lean derivation of this exact statement from that theorem is at
 https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/UnconditionalS1.lean.
 -/
-@[category research solved, question, AMS 33]
+@[category research open, question, AMS 33]
 theorem irrational_e_times_pi :
     Irrational (e * π) := by
   sorry
@@ -79,12 +82,13 @@ theorem irrational_e_times_pi :
 /--
 Is $e ^ e$ irrational?
 
-Follows from OpenAI's December 2026 Lean theorem [OAI26s]
+This would follow from OpenAI's December 2026 Lean theorem [OAI26s] (preprint, not yet
+refereed)
 `OAI.NumberTheory.Transcendence.Exponential.transcendental_e_pow_e`.
-A Lean proof of this exact statement is at
+A Lean derivation of this exact statement from that theorem is at
 https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/UnconditionalS1.lean.
 -/
-@[category research solved, question, AMS 33]
+@[category research open, question, AMS 33]
 theorem irrational_e_to_e :
     Irrational (e ^ e) := by
   sorry
@@ -92,12 +96,13 @@ theorem irrational_e_to_e :
 /--
 Is $\pi ^ e$ irrational?
 
-This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+This follows from Schanuel's conjecture, for which OpenAI claims a proof (December 2026
+preprint, not yet refereed) [OAI26s].
 A Lean proof from Schanuel's conjecture (Mathlib only) is
 `MarkSchanuel.transcendental_pi_pow_e` at
 https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor4.lean#L48 (transcendence implies irrationality).
 -/
-@[category research solved, question, AMS 33]
+@[category research open, question, AMS 33]
 theorem irrational_pi_to_e :
     Irrational (π ^ e) := by
   sorry
@@ -105,12 +110,13 @@ theorem irrational_pi_to_e :
 /--
 Is $\pi ^ \pi$ irrational?
 
-This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+This follows from Schanuel's conjecture, for which OpenAI claims a proof (December 2026
+preprint, not yet refereed) [OAI26s].
 A Lean proof from Schanuel's conjecture (Mathlib only) is
 `MarkSchanuel.transcendental_pi_pow_pi` at
 https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor2.lean#L101 (transcendence implies irrationality).
 -/
-@[category research solved, question, AMS 33]
+@[category research open, question, AMS 33]
 theorem irrational_pi_to_pi :
     Irrational (π ^ π) := by
   sorry
@@ -118,12 +124,13 @@ theorem irrational_pi_to_pi :
 /--
 Is $\ln(\pi)$ irrational?
 
-This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+This follows from Schanuel's conjecture, for which OpenAI claims a proof (December 2026
+preprint, not yet refereed) [OAI26s].
 A Lean proof from Schanuel's conjecture (Mathlib only) is
 `MarkSchanuel.transcendental_log_pi` at
 https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor1.lean#L68 (transcendence implies irrationality).
 -/
-@[category research solved, question, AMS 33]
+@[category research open, question, AMS 33]
 theorem irrational_ln_pi :
     Irrational (log π) := by
   sorry

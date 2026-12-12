@@ -37,11 +37,12 @@ namespace Exponentials
 Let $x_0, x_1$ and $y_0, y_1$ be $\mathbb Q$-linearly independent pairs of complex numbers,
 then some $e^{x_i y_j}$ is transcendental.
 
-Proved by OpenAI in December 2026 [OAI26s], with a Lean proof
+OpenAI claims a proof (December 2026 preprint, not yet refereed) [OAI26s],
+with a Lean proof
 `OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture`
 in openai/math (commit 0a7d702).
 -/
-@[category research solved, AMS 33]
+@[category research open, AMS 33]
 theorem four_exponentials_conjecture (x : Fin 2 → ℂ) (y : Fin 2 → ℂ)
     (h1 : LinearIndependent ℚ x) (h2 : LinearIndependent ℚ y) :
     ∃ i j : Fin 2, Transcendental ℚ (exp (x i * y j)) := by
@@ -51,11 +52,12 @@ theorem four_exponentials_conjecture (x : Fin 2 → ℂ) (y : Fin 2 → ℂ)
 The four exponential conjecture would imply that for any irrational number $t$,
 at least one of the numbers $2^t$ and $3^t$ is transcendental.
 
-Proved by OpenAI in December 2026 [OAI26s], with a Lean proof
+OpenAI claims a proof (December 2026 preprint, not yet refereed) [OAI26s],
+with a Lean proof
 `OAI.NumberTheory.Transcendence.Exponential.two_pow_three_pow_transcendental`
 in openai/math (commit 0a7d702).
 -/
-@[category research solved, AMS 11]
+@[category research open, AMS 11]
 theorem two_pow_three_pow_transcendental (t : ℝ) (h : Irrational t) :
     Transcendental ℚ (2 ^ t : ℝ) ∨ Transcendental ℚ (3 ^ t : ℝ) := by
   sorry
