@@ -24,6 +24,8 @@ public import FormalConjecturesUtil
 - [Wikipedia](https://en.wikipedia.org/wiki/Irrational_number#Open_questions)
 - [OAI26a] OpenAI, *Catalan's constant is irrational*. OpenAI Math Release preprint (2026).
   https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Catalans-constant-is-irrational-September-24-2026/paper.pdf
+- [OAI26s] OpenAI, *Schanuel's conjecture*, OpenAI Math Release preprint (December 2026),
+  [github.com/openai/math](https://github.com/openai/math).
 -/
 
 @[expose] public section
@@ -37,32 +39,52 @@ local notation "e" => exp 1
 
 namespace Irrational
 
-/-- Are $e$ and $\pi$ algebraically independent? -/
-@[category research open, question, AMS 33]
+/-- Are $e$ and $\pi$ algebraically independent?
+
+Proved by OpenAI in December 2026 [OAI26s], with a Lean proof
+`OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_pi`
+in openai/math (commit 0a7d702).
+-/
+@[category research solved, question, AMS 33]
 theorem algebraicIndependent_e_pi :
     AlgebraicIndependent ℚ ![e, π] := by
   sorry
 
 /--
 Is $e + \pi$ irrational?
+
+Follows from OpenAI's December 2026 Lean theorem [OAI26s]
+`OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_add_pi_e_mul_pi`.
+A Lean proof of this exact statement is at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/UnconditionalS1.lean.
 -/
-@[category research open, question, AMS 33]
+@[category research solved, question, AMS 33]
 theorem irrational_e_plus_pi :
     Irrational (e + π) := by
   sorry
 
 /--
 Is $e \pi$ irrational?
+
+Follows from OpenAI's December 2026 Lean theorem [OAI26s]
+`OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_add_pi_e_mul_pi`.
+A Lean proof of this exact statement is at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/UnconditionalS1.lean.
 -/
-@[category research open, question, AMS 33]
+@[category research solved, question, AMS 33]
 theorem irrational_e_times_pi :
     Irrational (e * π) := by
   sorry
 
 /--
 Is $e ^ e$ irrational?
+
+Follows from OpenAI's December 2026 Lean theorem [OAI26s]
+`OAI.NumberTheory.Transcendence.Exponential.transcendental_e_pow_e`.
+A Lean proof of this exact statement is at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/UnconditionalS1.lean.
 -/
-@[category research open, question, AMS 33]
+@[category research solved, question, AMS 33]
 theorem irrational_e_to_e :
     Irrational (e ^ e) := by
   sorry

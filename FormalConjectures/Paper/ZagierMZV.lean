@@ -29,6 +29,8 @@ public import FormalConjecturesUtil
 - [DG05] P. Deligne and A. Goncharov. Groupes fondamentaux motiviques de Tate mixte. Ann. Sci.
   Ecole Norm. Sup. (4), 38(1):1–56, 2005.
 - [OEIS A000931](https://oeis.org/A000931)
+- [OAI26z] OpenAI, *Algebraic independence of odd zeta values*, OpenAI Math Release preprint
+  (December 2026), [github.com/openai/math](https://github.com/openai/math).
 -/
 
 @[expose] public section
@@ -92,8 +94,13 @@ def zagierDim : ℕ → ℕ
 The $\mathbb{Q}$-dimension of the vector space spanned by all multiple zeta values
 of weight $n$ equals $d_n$, where $d_n$ is the Zagier dimension sequence
 satisfying $d_0 = 1$, $d_1 = 0$, $d_2 = 1$, and $d_n = d_{n-2} + d_{n-3}$ for $n \geq 3$.
+
+Proved by OpenAI in December 2026 [OAI26z], with a Lean proof
+`OAI.NumberTheory.Transcendence.MixedTate.ZagierMZV.zagier_conjecture`
+in openai/math (commit 0a7d702).
+OpenAI's file states the conjecture with the same definitions as this file.
 -/
-@[category research open, question, AMS 11]
+@[category research solved, question, AMS 11]
 theorem zagier_conjecture :
     ∀ n : ℕ, Module.finrank ℚ (mzvSpanOfWeight n) = zagierDim n := by
   sorry

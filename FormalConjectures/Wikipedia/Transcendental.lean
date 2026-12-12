@@ -20,7 +20,10 @@ public import FormalConjecturesUtil
 /-!
 # Open questions on transcendence of numbers
 
-*Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Transcendental_number)
+*References:*
+- [Wikipedia](https://en.wikipedia.org/wiki/Transcendental_number)
+- [OAI26s] OpenAI, *Schanuel's conjecture*, OpenAI Math Release preprint (December 2026),
+  [github.com/openai/math](https://github.com/openai/math).
 -/
 
 @[expose] public section
@@ -31,15 +34,25 @@ namespace Transcendental
 
 /--
 $e + \pi$ is transcendental.
+
+Follows from OpenAI's December 2026 Lean theorem [OAI26s]
+`OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_add_pi_e_mul_pi`.
+A Lean proof of this exact statement is at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/UnconditionalS1.lean.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem exp_add_pi_transcendental : Transcendental ℚ (exp 1 + π) := by
   sorry
 
 /--
 $e\pi$ is transcendental.
+
+Follows from OpenAI's December 2026 Lean theorem [OAI26s]
+`OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_add_pi_e_mul_pi`.
+A Lean proof of this exact statement is at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/UnconditionalS1.lean.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem exp_mul_pi_transcendental : Transcendental ℚ (exp 1 * π) := by
   sorry
 
@@ -52,8 +65,12 @@ theorem exp_pow_pi_sq_transcendental : Transcendental ℚ (exp (π ^ 2)) := by
 
 /--
 $e^e$ is transcendental.
+
+Proved by OpenAI in December 2026 [OAI26s], with a Lean proof
+`OAI.NumberTheory.Transcendence.Exponential.exp_exp_transcendental`
+in openai/math (commit 0a7d702).
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem exp_exp_transcendental : Transcendental ℚ (exp (exp 1)) := by
   sorry
 
