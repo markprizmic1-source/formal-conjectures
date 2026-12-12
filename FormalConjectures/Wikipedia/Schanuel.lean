@@ -20,7 +20,10 @@ public import FormalConjecturesUtil
 /-!
 # Schanuel's Conjecture
 
-*Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Schanuel%27s_conjecture)
+*References:*
+- [Wikipedia](https://en.wikipedia.org/wiki/Schanuel%27s_conjecture)
+- [OAI26s] OpenAI, *Schanuel's conjecture*, OpenAI Math Release preprint (December 2026),
+  [github.com/openai/math](https://github.com/openai/math).
 -/
 
 @[expose] public section
@@ -34,8 +37,12 @@ namespace Schanuel
 Given any set of $n$ complex numbers $\{z_1, ..., z_n\}$ that are linearly independent over
 $\mathbb{Q}$, the field extension $\mathbb{Q}(z_1, ..., z_n, e^{z_1}, ..., e^{z_n})$
 has transcendence degree at least $n$ over $\mathbb{Q}$.
+
+Proved by OpenAI in December 2026 [OAI26s], with a Lean proof
+`OAI.NumberTheory.Transcendence.schanuel`
+in openai/math (commit 0a7d702).
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem schanuel_conjecture (n : ℕ) (z : Fin n → ℂ) (h : LinearIndependent ℚ z) :
     n ≤ Algebra.trdeg ℚ (adjoin ℚ (Set.range z ∪ Set.range (cexp ∘ z))) := by
   sorry

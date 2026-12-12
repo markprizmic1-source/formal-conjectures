@@ -91,24 +91,39 @@ theorem irrational_e_to_e :
 
 /--
 Is $\pi ^ e$ irrational?
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_pi_pow_e` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor4.lean#L48 (transcendence implies irrationality).
 -/
-@[category research open, question, AMS 33]
+@[category research solved, question, AMS 33]
 theorem irrational_pi_to_e :
     Irrational (π ^ e) := by
   sorry
 
 /--
 Is $\pi ^ \pi$ irrational?
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_pi_pow_pi` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor2.lean#L101 (transcendence implies irrationality).
 -/
-@[category research open, question, AMS 33]
+@[category research solved, question, AMS 33]
 theorem irrational_pi_to_pi :
     Irrational (π ^ π) := by
   sorry
 
 /--
 Is $\ln(\pi)$ irrational?
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_log_pi` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor1.lean#L68 (transcendence implies irrationality).
 -/
-@[category research open, question, AMS 33]
+@[category research solved, question, AMS 33]
 theorem irrational_ln_pi :
     Irrational (log π) := by
   sorry

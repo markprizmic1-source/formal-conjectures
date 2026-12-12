@@ -58,8 +58,13 @@ theorem exp_mul_pi_transcendental : Transcendental ℚ (exp 1 * π) := by
 
 /--
 $e^{\pi^2}$ is transcendental.
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_exp_pi_sq` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor2.lean#L45.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem exp_pow_pi_sq_transcendental : Transcendental ℚ (exp (π ^ 2)) := by
   sorry
 
@@ -76,36 +81,61 @@ theorem exp_exp_transcendental : Transcendental ℚ (exp (exp 1)) := by
 
 /--
 $\pi^e$ is transcendental.
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_pi_pow_e` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor4.lean#L48.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem pi_pow_exp_transcendental : Transcendental ℚ (π ^ (exp 1)) := by
   sorry
 
 /--
 $\pi^{\sqrt{2}}$ is transcendental.
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_pi_pow_sqrt_two` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor3.lean#L26.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem pi_pow_sqrt_two_transcendental : Transcendental ℚ (π ^ √2) := by
   sorry
 
 /--
 $\pi^{\pi}$ is transcendental.
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_pi_pow_pi` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor2.lean#L101.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem pi_pow_pi_transcendental : Transcendental ℚ (π ^ π) := by
   sorry
 
 /--
 $\pi^{\pi^{\pi}}$ is transcendental.
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_pi_pow_pi_pow_pi` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor5.lean#L117.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem pi_pow_pi_pow_pi_transcendental : Transcendental ℚ (π ^ (π ^ π)) := by
   sorry
 
 /--
 $\pi^{\pi^{\pi^\pi}}$ is transcendental.
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_pi_pow_pi_pow_pi_pow_pi` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor5.lean#L121.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem pi_pow_pi_pow_pi_pow_pi_transcendental : Transcendental ℚ (π ^ (π ^ (π ^ π))) := by
   sorry
 
@@ -117,29 +147,49 @@ but this formulation is of interest in its own right,
 as it could in principle be proven by direct computation.
 
 *Reference:* [YouTube](https://www.youtube.com/watch?v=BdHFLfv-ThQ)
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.pi_tower4_not_integer` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor5.lean#L125.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem pi_pow_pi_pow_pi_pow_pi_not_integer : ¬ ∃ (n : ℤ), π ^ π ^ π ^ π = n := by
   sorry
 
 /--
 $\log(\pi)$ is transcendental.
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_log_pi` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor1.lean#L68.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem rlog_pi_transcendental : Transcendental ℚ (log π) := by
   sorry
 
 /--
 $\log(\log(2))$ is transcendental.
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_log_log_two` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor6.lean#L24.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem rlog_rlog_two_transcendental : Transcendental ℚ ((2 : ℝ).log.log) := by
   sorry
 
 /--
 $\sin(e)$ is transcendental.
+
+This follows from Schanuel's conjecture, which OpenAI proved in December 2026 [OAI26s].
+A Lean proof from Schanuel's conjecture (Mathlib only) is
+`MarkSchanuel.transcendental_sin_e` at
+https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/9c595e7982a638bdac52c3cc55f7c1c601c9b4c5/lean/schanuel_consequences/Mark/Cor3.lean#L56.
 -/
-@[category research open, AMS 11 33]
+@[category research solved, AMS 11 33]
 theorem sin_exp_transcendental : Transcendental ℚ (Real.sin (exp 1)) := by
   sorry
 
