@@ -33,6 +33,10 @@ public import FormalConjecturesUtil
 - [DiEl12] Dietmann, R. and Elsholtz, C., _Hilbert cubes in progression-free sets and in the set
   of squares II_. [arXiv:1207.1461](https://arxiv.org/abs/1207.1461) (2012).
 - [So07] Solymosi, J., _Elementary additive combinatorics_. Additive combinatorics (2007), 29-38.
+- [Alp26] Alpöge, L., an anonymous collaborator and Claude, Lean proofs of 41 statements
+  published on 7 December 2026 ([statements](https://alpo.ge/statements_only.tar.gz)), verified by
+  A. Sutherland ([verification page](https://math.mit.edu/~drew/alpoge-anon-claude/)), December 2026.
+  Not refereed.
 -/
 
 @[expose] public section
@@ -96,6 +100,10 @@ A question of Brown, Erdős, and Freedman [BEF90]. This is the second question. 
 $b_i$ are nonzero integers, as in [BEU26]. Solymosi [So07] conjectured that the answer is no, and
 Cilleruelo and Granville [CiGr07] observed that the answer is no conditional on the
 Bombieri-Lang conjecture.
+
+The December 2026 release [Alp26] (not yet refereed) contains a uniform bound for rational points
+on curves of general type; together with the reduction of [CiGr07], this would answer the question
+in the negative.
 -/
 @[category research open, question, AMS 11]
 theorem erdos_782.parts.ii :
